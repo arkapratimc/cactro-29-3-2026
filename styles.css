@@ -1,0 +1,43 @@
+#highlight-save-popup {
+  position: absolute;
+  z-index: 10000;
+  background: #fff;
+  border: 2px solid #4CAF50;
+  border-radius: 8px;
+  padding: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  animation: slideIn 0.2s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#save-highlight-btn {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+#save-highlight-btn:hover {
+  background: #45a049;
+}
+
+.highlighted-text {
+  background-color: #ffeb3b !important;
+  padding: 2px;
+  border-radius: 2px;
+}
